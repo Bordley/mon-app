@@ -1,0 +1,30 @@
+
+# Les dépendances Node — déjà installées par npm install dans le conteneur
+node_modules/
+
+# L'historique Git — inutile dans une image de production
+.git/
+.gitignore
+
+# Les fichiers d'environnement locaux — JAMAIS dans une image
+.env
+.env.local
+.env.*.local
+
+# Les logs — inutiles en production
+*.log
+npm-debug.log*
+
+# Les fichiers de test — on ne teste pas en production
+tests/
+__tests__/
+*.test.js
+*.spec.js
+
+# Les fichiers Docker eux-mêmes — pas besoin dans le conteneur
+Dockerfile
+.dockerignore
+
+# Les dossiers de couverture de code et outils de dev
+coverage/
+.nyc_output/
